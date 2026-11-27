@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TenorOps provides an AI‑powered platform for restaurant operations, offering real‑time oversight, automated photo and receipt processing, inventory management, and workflow automation across multiple locations. The solution leverages computer vision and natural language processing to streamline tasks such as task‑photo review, delivery bill handling, and compliance checks, helping restaurant teams act faster and maintain consistent standards.
+TenorOps provides an AI‑powered platform that streamlines restaurant operations by automating the first pass on task photos, delivery bills, and other operational data. The system offers real‑time oversight across locations, helping teams review, act, and follow up with contextual evidence. Features include daily standards enforcement, inventory tracking, production monitoring, and follow‑up workflows, all delivered through an intuitive dashboard and integrated free tools for cost calculations and checklists.
 
-**Areas:** Restaurant Operations · AI Platform · Checklists · Compliance
+**Areas:** Company · AI · Restaurant · Operations · Platform
 
 ## TenorOps on APIs.io
 
@@ -74,7 +74,7 @@ Everything profiled for TenorOps is published on APIs.io rather than in this rep
 
 ### APIs (1)
 
-- [TenorOps API](https://apis.io/apis/tenorops-com/tenorops-api/) — TenorOps provides an AI‑powered platform for restaurant operations. No public machine‑readable API contract was found; the website is JavaScript‑rendered…
+- [TenorOps API](https://apis.io/apis/tenorops-com/tenorops-api/) — API for TenorOps platform
 
 ### Published properties
 
@@ -91,6 +91,7 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://tenorops.com/)
+- [Documentation](https://tenorops.com/resources/)
 - [Pricing](https://tenorops.com/pricing)
 - [Terms of service](https://tenorops.com/terms)
 - [Privacy policy](https://tenorops.com/privacy)
@@ -98,18 +99,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 12.7** — emerging · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 16.3** — emerging · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 58.9 |
+| Discoverability | 76.8 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 4.8 |
-| Developer ergonomics | 0.0 |
+| Developer ergonomics | 9.5 |
 | Access clarity | 36.2 |
 
-**Agent readiness 10.4** — agent-aware
+**Agent readiness 9.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -125,7 +126,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | yes |
-| Consent Identity | signal |
+| Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -135,11 +136,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tenorops-com/](https://apis.io/providers/tenorops-com/).
 
